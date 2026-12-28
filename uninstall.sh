@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Pulso uninstaller — remove the app, the login item and, if you say so, your data.
 #
-#   curl -fsSL https://raw.githubusercontent.com/Zovaris/Pulso/main/uninstall.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/sthbryan/Pulso/main/uninstall.sh | bash
 #
 # Options (env):
 #   PULSO_APPDIR=/Applications   where the app was installed

@@ -79,13 +79,13 @@ The cask is in my own tap, so Homebrew trusts just that cask. Use the full name 
 Without Homebrew, the installer script fetches the latest release, puts it in `/Applications`, and clears the quarantine flag:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Zovaris/Pulso/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/sthbryan/Pulso/main/install.sh | bash
 ```
 
 Pulso is ad-hoc signed but not notarized, since that needs a paid Apple Developer account. The first open may ask for confirmation in System Settings → Privacy & Security, or via right click → Open. To remove it again:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Zovaris/Pulso/main/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/sthbryan/Pulso/main/uninstall.sh | bash
 ```
 
 ---
