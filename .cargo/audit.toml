@@ -1,0 +1,4 @@
+[advisories]
+# zbus is only built on Linux and Pulso ships for macOS. The Tauri plugins still require zbus 5,
+# which has no fix; remove this once they move to 6.9 or later.
+ignore = ["RUSTSEC-2026-0724"]
