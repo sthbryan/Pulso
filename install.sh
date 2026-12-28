@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
 # Pulso installer — fetch the latest release build and put it in /Applications.
 #
-#   curl -fsSL https://raw.githubusercontent.com/Zovaris/Pulso/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/sthbryan/Pulso/main/install.sh | bash
 #
 # Options (env):
 #   PULSO_VERSION=0.2.1          pin a version (without the leading v)
 #   PULSO_APPDIR=/Applications   where Pulso.app lands
 set -euo pipefail
 
-REPO="${PULSO_REPO:-Zovaris/Pulso}"
+REPO="${PULSO_REPO:-sthbryan/Pulso}"
 APP_NAME="Pulso"
 BASE_URL="https://github.com/${REPO}/releases"
 API_URL="https://api.github.com/repos/${REPO}/releases"
